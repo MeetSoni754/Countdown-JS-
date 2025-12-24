@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown & Quotes App</title>
+    <link rel="stylesheet" href="../Countdown/style.css">
+    <link rel="script" href="../Countdown/script.js">
+</head>
+
+<body>
+
+    
+    <div id="welcomeBox">
+        <p>Welcome to the Countdown & Quotes App!</p>
+        <button onclick="closeWelcome()">Close</button>
+    </div>
+
+    
+    <div class="section">
+        <h2>Countdown Timer</h2>
+        <input type="number" id="secondsInput" placeholder="Enter seconds">
+        <br><br>
+        <button onclick="startTimer()">Start</button>
+        <button onclick="stopTimer()">Stop / Reset</button>
+        <p id="timerDisplay">Time: 0</p>
+    </div>
+
+    
+    <div class="section">
+        <h2>Motivational Quotes</h2>
+        <p id="quoteDisplay"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
